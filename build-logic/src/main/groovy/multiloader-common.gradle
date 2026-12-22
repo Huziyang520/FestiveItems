@@ -61,7 +61,8 @@ processResources {
             'neoforge_version'        : neoforge_version,
             'credits'                 : credits,
             'java_version'            : java_version,
-            'keenlib_version'         : keenlib_version
+            'keenlib_version'         : keenlib_version,
+            'fcap_version'            : project.findProperty('fcap_version') ?: ''
     ]
 
     var jsonExpandProps = expandProps.collectEntries {

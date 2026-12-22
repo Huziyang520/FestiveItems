@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": "minecraft:red_wool",
+    "b": "minecraft:white_wool"
+  },
+  "pattern": [
+    " a ",
+    "a a",
+    "bbb"
+  ],
+  "result": {
+    "id": "festiveitems:christmas_hat"
+  }
+}

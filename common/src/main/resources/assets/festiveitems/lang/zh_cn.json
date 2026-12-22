@@ -1,4 +1,10 @@
 {
   "item.festiveitems.christmas_hat": "圣诞帽",
-  "itemGroup.festiveitems.main": "节日物品"
+  "itemGroup.festiveitems.main": "节日物品",
+  "festiveitems.configuration.title": "节日物品",
+  "festiveitems.configuration.mobs": "人形怪物",
+  "festiveitems.configuration.mobs.mob_hat_chance": "圣诞帽生成概率（%）",
+  "festiveitems.configuration.mobs.mob_hat_chance.tooltip": "人形怪物生成时戴着圣诞帽的概率。",
+  "festiveitems.configuration.mobs.mob_hat_christmas_chance": "圣诞节期间概率（%）",
+  "festiveitems.configuration.mobs.mob_hat_christmas_chance.tooltip": "12 月 24 日至 1 月 6 日期间使用的概率。"
 }

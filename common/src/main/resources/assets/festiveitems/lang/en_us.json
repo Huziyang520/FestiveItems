@@ -1,4 +1,10 @@
 {
   "item.festiveitems.christmas_hat": "Christmas Hat",
-  "itemGroup.festiveitems.main": "Festive Items"
+  "itemGroup.festiveitems.main": "Festive Items",
+  "festiveitems.configuration.title": "Festive Items",
+  "festiveitems.configuration.mobs": "Humanoid monsters",
+  "festiveitems.configuration.mobs.mob_hat_chance": "Christmas hat chance (%)",
+  "festiveitems.configuration.mobs.mob_hat_chance.tooltip": "Chance for a humanoid monster to spawn wearing a Christmas hat.",
+  "festiveitems.configuration.mobs.mob_hat_christmas_chance": "Christmas season chance (%)",
+  "festiveitems.configuration.mobs.mob_hat_christmas_chance.tooltip": "Chance used from December 24 through January 6."
 }
