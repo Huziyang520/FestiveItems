@@ -1,5 +1,7 @@
 # 🎄 Festive Items
 
+![Festive Items](https://raw.githubusercontent.com/Huziyang520/FestiveItems/26.4/common/src/main/resources/festiveitems.png)
+
 Adds festive supplies. 🎁
 
 添加了节日用品。🎁
