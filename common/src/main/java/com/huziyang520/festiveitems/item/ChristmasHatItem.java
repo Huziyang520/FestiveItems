@@ -1,6 +1,8 @@
 package com.huziyang520.festiveitems.item;
 
 import com.huziyang520.festiveitems.Constants;
+import com.huziyang520.keenlib.accessory.AccessorySlot;
+import com.huziyang520.keenlib.accessory.KeenAccessories;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -25,12 +27,12 @@ public class ChristmasHatItem extends Item {
      * Factory used by the registry; the head slot is the only component needed.
      */
     public static ChristmasHatItem create(Properties properties) {
-        return new ChristmasHatItem(properties
+        return new ChristmasHatItem(KeenAccessories.wearable(properties
                 .stacksTo(1)
                 .component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.HEAD)
-                        .setEquipSound(SoundEvents.ARMOR_EQUIP_LEATHER.value())
+                        .setEquipSound(SoundEvents.ARMOR_EQUIP_LEATHER)
                         .setSwappable(true)
                         .setDamageOnHurt(false)
-                        .build()));
+                        .build()), AccessorySlot.HEAD));
     }
 }

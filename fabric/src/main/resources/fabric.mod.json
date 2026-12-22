@@ -17,6 +17,9 @@
     "entrypoints": {
         "main": [
             "com.huziyang520.festiveitems.fabric.FestiveItemsFabric"
+        ],
+        "client": [
+            "com.huziyang520.festiveitems.fabric.FestiveItemsFabric"
         ]
     },
     "custom": {

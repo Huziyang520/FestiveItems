@@ -5,6 +5,7 @@ import com.huziyang520.festiveitems.FestiveItems;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.api.distmarker.Dist;
 
 /**
  * NeoForge entry: registration is deferred, so the mod event bus is required.
@@ -12,8 +13,11 @@ import net.neoforged.fml.common.Mod;
 @Mod(Constants.MOD_ID)
 public class FestiveItemsNeoForge {
 
-    public FestiveItemsNeoForge(IEventBus eventBus, ModContainer container) {
+    public FestiveItemsNeoForge(IEventBus eventBus, ModContainer container, Dist dist) {
         FestiveItems.bind(eventBus);
         FestiveItems.init();
+        if (dist.isClient()) {
+            FestiveItemsNeoForgeClient.register();
+        }
     }
 }
