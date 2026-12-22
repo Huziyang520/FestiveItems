@@ -14,7 +14,7 @@ Adds festive supplies. 🎁
 
 ### 📜 License
 
-Released under MITNC (MIT with a non-commercial restriction). See `LICENSE`.
+Released under MITNC (MIT + NO CLAUDE). See `LICENSE`.
 
 ---
 
@@ -32,4 +32,18 @@ Released under MITNC (MIT with a non-commercial restriction). See `LICENSE`.
 
 ### 📜 许可证
 
-本项目基于 MITNC（带非商业限制的 MIT）发布，详见 `LICENSE`。
+本项目基于 MITNC（MIT + NO CLAUDE）许可证发布，详见 `LICENSE`。
+
+---
+
+> ## **Festive Items**
+>
+> 🧩 **Prerequisites:** KeenLib, Forge Config API Port (Fabric)
+>
+> 🗂️ **Repository:** [Huziyang520/FestiveItems](https://github.com/Huziyang520/FestiveItems)
+>
+> 🐛 **Issues:** [GitHub Issues](https://github.com/Huziyang520/FestiveItems/issues)
+>
+> 💬 **Backup feedback:** [issue.mengcai.online](https://issue.mengcai.online/)
+>
+> 👤 **Author:** Huziyang520
