@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "festiveitems:christmas_hat"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "festiveitems:christmas_hat"
+      }
+    ]
+  }
+}
