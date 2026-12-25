@@ -49,6 +49,9 @@ public final class FestiveItems {
         Holder<Item> hat = christmasHat;
         KeenMobEquipment.register(KeenMobEquipment::isHumanoidMonster, EquipmentSlot.HEAD,
                 () -> new ItemStack(hat.value()), FestiveItemsConfig::mobHatChance);
+        KeenMobEquipment.register(entity -> !KeenMobEquipment.isHumanoidMonster(entity), EquipmentSlot.HEAD,
+                () -> new ItemStack(hat.value()),
+                () -> FestiveItemsConfig.nonHumanoidHatEnabled() ? FestiveItemsConfig.mobHatChance() : 0.0);
 
         KeenLoot.addChance(BuiltInLootTables.SIMPLE_DUNGEON, hat, 15.0F, 1, 1);
         KeenLoot.addChance(BuiltInLootTables.ABANDONED_MINESHAFT, hat, 12.0F, 1, 1);

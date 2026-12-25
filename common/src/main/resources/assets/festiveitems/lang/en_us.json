@@ -2,10 +2,12 @@
   "item.festiveitems.christmas_hat": "Christmas Hat",
   "itemGroup.festiveitems.main": "Festive Items",
   "festiveitems.configuration.title": "Festive Items",
-  "festiveitems.configuration.mobs": "Humanoid monsters",
+  "festiveitems.configuration.mobs": "Mobs",
   "festiveitems.configuration.mobs.mob_hat_chance": "Christmas hat chance (%)",
-  "festiveitems.configuration.mobs.mob_hat_chance.tooltip": "Chance for a humanoid monster to spawn wearing a Christmas hat.",
+  "festiveitems.configuration.mobs.mob_hat_chance.tooltip": "Chance for a mob to spawn wearing a Christmas hat.",
   "festiveitems.configuration.mobs.mob_hat_christmas_chance": "Christmas season chance (%)",
   "festiveitems.configuration.mobs.mob_hat_christmas_chance.tooltip": "Chance used from December 24 through January 6.",
+  "festiveitems.configuration.mobs.non_humanoid_hat": "Non-humanoid mobs wear hats",
+  "festiveitems.configuration.mobs.non_humanoid_hat.tooltip": "Let non-humanoid mobs spawn wearing the Christmas hat at the same chance as humanoid monsters.",
   "modmenu.festiveitems.backup": "Backup feedback"
 }

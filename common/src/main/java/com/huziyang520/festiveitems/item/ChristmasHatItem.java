@@ -16,6 +16,9 @@ import net.minecraft.world.item.equipment.Equippable;
  * whenever an asset id is present, which clears {@code LivingEntityRenderState.headItem}; the item
  * model would then never be drawn on the head. Leaving the asset out routes the hat through
  * {@code CustomHeadLayer}, so the real 3D model is rendered instead of a flat armour layer.
+ *
+ * <p>Mobs without a {@code CustomHeadLayer} are drawn by KeenLib's headwear layer, which fits the
+ * model to the mob's head geometry.
  */
 public class ChristmasHatItem extends Item {
 

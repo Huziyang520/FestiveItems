@@ -15,8 +15,10 @@ public final class FestiveItemsConfig {
     private static final String SECTION_MOBS = "mobs";
     private static final String MOB_HAT_CHANCE = "mob_hat_chance";
     private static final String MOB_HAT_CHRISTMAS_CHANCE = "mob_hat_christmas_chance";
+    private static final String NON_HUMANOID_HAT = "non_humanoid_hat";
     private static final int DEFAULT_MOB_HAT_CHANCE = 5;
     private static final int DEFAULT_MOB_HAT_CHRISTMAS_CHANCE = 50;
+    private static final boolean DEFAULT_NON_HUMANOID_HAT = true;
     private static final String LABEL_PREFIX = "festiveitems.configuration.";
 
     private static final KeenConfig FILE = KeenConfig.create(Constants.MOD_ID);
@@ -27,17 +29,22 @@ public final class FestiveItemsConfig {
     public static void register() {
         KeenConfigApi.business(Constants.MOD_ID, KeenText.trans(LABEL_PREFIX + "title", Constants.MOD_NAME))
                 .scope(KeenConfigScope.SERVER)
-                .category(SECTION_MOBS, KeenText.trans(LABEL_PREFIX + SECTION_MOBS, "Humanoid monsters"))
+                .category(SECTION_MOBS, KeenText.trans(LABEL_PREFIX + SECTION_MOBS, "Mobs"))
                 .intSlider(MOB_HAT_CHANCE, DEFAULT_MOB_HAT_CHANCE, 0, 100,
                         KeenText.trans(LABEL_PREFIX + SECTION_MOBS + "." + MOB_HAT_CHANCE,
                                 "Christmas hat chance (%)"),
                         KeenText.trans(LABEL_PREFIX + SECTION_MOBS + "." + MOB_HAT_CHANCE + ".tooltip",
-                                "Chance for a humanoid monster to spawn wearing a Christmas hat."))
+                                "Chance for a mob to spawn wearing a Christmas hat."))
                 .intSlider(MOB_HAT_CHRISTMAS_CHANCE, DEFAULT_MOB_HAT_CHRISTMAS_CHANCE, 0, 100,
                         KeenText.trans(LABEL_PREFIX + SECTION_MOBS + "." + MOB_HAT_CHRISTMAS_CHANCE,
                                 "Christmas season chance (%)"),
                         KeenText.trans(LABEL_PREFIX + SECTION_MOBS + "." + MOB_HAT_CHRISTMAS_CHANCE + ".tooltip",
                                 "Chance used from December 24 through January 6."))
+                .booleanToggle(NON_HUMANOID_HAT, DEFAULT_NON_HUMANOID_HAT,
+                        KeenText.trans(LABEL_PREFIX + SECTION_MOBS + "." + NON_HUMANOID_HAT,
+                                "Non-humanoid mobs wear hats"),
+                        KeenText.trans(LABEL_PREFIX + SECTION_MOBS + "." + NON_HUMANOID_HAT + ".tooltip",
+                                "Let non-humanoid mobs spawn wearing the Christmas hat at the same chance as humanoid monsters."))
                 .submit();
     }
 
@@ -49,5 +56,10 @@ public final class FestiveItemsConfig {
         int value = FILE.getInt(christmas ? MOB_HAT_CHRISTMAS_CHANCE : MOB_HAT_CHANCE,
                 christmas ? DEFAULT_MOB_HAT_CHRISTMAS_CHANCE : DEFAULT_MOB_HAT_CHANCE);
         return Math.max(0, Math.min(100, value)) / 100.0;
+    }
+
+    /** Whether non-humanoid mobs may spawn wearing the hat. */
+    public static boolean nonHumanoidHatEnabled() {
+        return FILE.getBoolean(NON_HUMANOID_HAT, DEFAULT_NON_HUMANOID_HAT);
     }
 }
